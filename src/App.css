@@ -1,0 +1,108 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background-color: #1a1a2e;
+  color: white;
+}
+
+/* ─── Home Screen ─── */
+.home {
+  padding: 3rem 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.home-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 0.3rem;
+}
+
+.home-subtitle {
+  font-size: 1.15rem;
+  color: #aaa;
+  margin-bottom: 2.5rem;
+}
+
+/* ─── Card Grid ─── */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.quiz-card {
+  border-radius: 18px;
+  padding: 2rem 1.5rem;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.quiz-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.quiz-card-emoji {
+  font-size: 2.8rem;
+}
+
+.quiz-card-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.quiz-card-desc {
+  font-size: 0.92rem;
+  opacity: 0.9;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.quiz-card-cta {
+  margin-top: auto;
+  padding-top: 0.8rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* ─── Quiz View ─── */
+.quiz-view {
+  padding: 1rem 1.5rem 3rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  transition: background 0.2s;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 600px) {
+  .home-title {
+    font-size: 2rem;
+  }
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
