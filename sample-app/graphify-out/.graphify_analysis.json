@@ -1,0 +1,351 @@
+{
+  "communities": {
+    "0": [
+      "ref_dom",
+      "ref_src",
+      "ref_vite_client",
+      "tsconfig_app",
+      "tsconfig_app_compileroptions",
+      "tsconfig_app_compileroptions_allowarbitraryextensions",
+      "tsconfig_app_compileroptions_allowimportingtsextensions",
+      "tsconfig_app_compileroptions_erasablesyntaxonly",
+      "tsconfig_app_compileroptions_jsx",
+      "tsconfig_app_compileroptions_lib",
+      "tsconfig_app_compileroptions_module",
+      "tsconfig_app_compileroptions_moduledetection",
+      "tsconfig_app_compileroptions_moduleresolution",
+      "tsconfig_app_compileroptions_noemit",
+      "tsconfig_app_compileroptions_nofallthroughcasesinswitch",
+      "tsconfig_app_compileroptions_nounusedlocals",
+      "tsconfig_app_compileroptions_nounusedparameters",
+      "tsconfig_app_compileroptions_skiplibcheck",
+      "tsconfig_app_compileroptions_target",
+      "tsconfig_app_compileroptions_tsbuildinfofile",
+      "tsconfig_app_compileroptions_types",
+      "tsconfig_app_compileroptions_verbatimmodulesyntax",
+      "tsconfig_app_include",
+      "tsconfig_app_json_ref_es2023"
+    ],
+    "1": [
+      "ref_react",
+      "src_app",
+      "src_app_app",
+      "src_components_board",
+      "src_components_board_board",
+      "src_components_board_columns",
+      "src_components_loginbar",
+      "src_components_loginbar_loginbar",
+      "src_components_taskcounter",
+      "src_components_taskcounter_rationale_1",
+      "src_components_taskcounter_taskcounter",
+      "src_components_taskform_taskform",
+      "src_components_tasklist_tasklist",
+      "src_context_authcontext",
+      "src_context_authcontext_authcontext",
+      "src_context_authcontext_authcontextvalue",
+      "src_context_authcontext_authprovider",
+      "src_hooks_useauth",
+      "src_hooks_useauth_useauth",
+      "src_hooks_usetasks_usetasks",
+      "src_main",
+      "src_types_user"
+    ],
+    "2": [
+      "src_api_client",
+      "src_api_client_apierror",
+      "src_api_client_apierror_constructor",
+      "src_api_client_makeid",
+      "src_api_client_method",
+      "src_api_client_rationale_27",
+      "src_api_client_rationale_3",
+      "src_api_client_request",
+      "src_api_client_requestoptions",
+      "src_api_client_sleep",
+      "src_api_tasksapi",
+      "src_api_tasksapi_createtask",
+      "src_api_tasksapi_deletetask",
+      "src_api_tasksapi_gettask",
+      "src_api_tasksapi_listtasks",
+      "src_api_tasksapi_now",
+      "src_api_tasksapi_store",
+      "src_api_tasksapi_updatetask",
+      "src_hooks_usetasks",
+      "src_hooks_usetasks_rationale_3",
+      "src_hooks_usetasks_usetasksresult",
+      "src_types_updatetaskinput"
+    ],
+    "3": [
+      "ref_node",
+      "ref_vite_config_ts",
+      "tsconfig_node",
+      "tsconfig_node_compileroptions",
+      "tsconfig_node_compileroptions_allowimportingtsextensions",
+      "tsconfig_node_compileroptions_erasablesyntaxonly",
+      "tsconfig_node_compileroptions_lib",
+      "tsconfig_node_compileroptions_module",
+      "tsconfig_node_compileroptions_moduledetection",
+      "tsconfig_node_compileroptions_noemit",
+      "tsconfig_node_compileroptions_nofallthroughcasesinswitch",
+      "tsconfig_node_compileroptions_nounusedlocals",
+      "tsconfig_node_compileroptions_nounusedparameters",
+      "tsconfig_node_compileroptions_skiplibcheck",
+      "tsconfig_node_compileroptions_target",
+      "tsconfig_node_compileroptions_tsbuildinfofile",
+      "tsconfig_node_compileroptions_types",
+      "tsconfig_node_compileroptions_verbatimmodulesyntax",
+      "tsconfig_node_include",
+      "tsconfig_node_json_ref_es2023"
+    ],
+    "4": [
+      "src_api_authapi_listknownusers",
+      "src_components_taskcard",
+      "src_components_taskcard_status_order",
+      "src_components_taskcard_taskcard",
+      "src_components_taskcard_taskcardprops",
+      "src_components_tasklist",
+      "src_components_tasklist_column_label",
+      "src_components_tasklist_tasklistprops",
+      "src_types_task",
+      "src_types_taskstatus",
+      "src_utils_format",
+      "src_utils_format_formatdate",
+      "src_utils_format_formatpriority",
+      "src_utils_format_formatrelative",
+      "src_utils_format_formatuser",
+      "src_utils_format_priority_color",
+      "src_utils_format_priority_label",
+      "src_utils_format_prioritycolor",
+      "src_utils_format_rationale_25",
+      "src_utils_format_summarizetask"
+    ],
+    "5": [
+      "oxlint",
+      "package_devdependencies",
+      "package_devdependencies_oxlint",
+      "package_devdependencies_types_node",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_devdependencies_vite",
+      "package_devdependencies_vitejs_plugin_react",
+      "types_node",
+      "types_react",
+      "types_react_dom",
+      "typescript",
+      "vite",
+      "vitejs_plugin_react"
+    ],
+    "6": [
+      "package",
+      "package_dependencies",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_lint",
+      "package_scripts_preview",
+      "package_type",
+      "package_version",
+      "react",
+      "react_dom"
+    ],
+    "7": [
+      "src_api_authapi",
+      "src_api_authapi_login",
+      "src_api_authapi_users",
+      "src_components_taskform",
+      "src_components_taskform_priorities",
+      "src_components_taskform_statuses",
+      "src_components_taskform_taskformprops",
+      "src_types",
+      "src_types_createtaskinput",
+      "src_types_priority",
+      "src_utils_validate",
+      "src_utils_validate_isvalidemail",
+      "src_utils_validate_rationale_10",
+      "src_utils_validate_validatetaskinput",
+      "src_utils_validate_validationresult"
+    ],
+    "8": [
+      "oxlintrc",
+      "oxlintrc_plugins",
+      "oxlintrc_rules",
+      "oxlintrc_rules_react_only_export_components",
+      "oxlintrc_rules_react_rules_of_hooks",
+      "oxlintrc_schema",
+      "ref_oxc",
+      "ref_typescript",
+      "ref_warn"
+    ],
+    "9": [
+      "tsconfig",
+      "tsconfig_files",
+      "tsconfig_references"
+    ],
+    "10": [
+      "vite_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08333333333333333,
+    "1": 0.18181818181818182,
+    "2": 0.16883116883116883,
+    "3": 0.1,
+    "4": 0.20526315789473684,
+    "5": 0.13333333333333333,
+    "6": 0.13333333333333333,
+    "7": 0.21904761904761905,
+    "8": 0.2222222222222222,
+    "9": 0.6666666666666666,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "tsconfig_app_compileroptions",
+      "label": "compilerOptions",
+      "degree": 18
+    },
+    {
+      "id": "tsconfig_node_compileroptions",
+      "label": "compilerOptions",
+      "degree": 15
+    },
+    {
+      "id": "src_api_client_request",
+      "label": "request()",
+      "degree": 10
+    },
+    {
+      "id": "src_types_task",
+      "label": "Task",
+      "degree": 9
+    },
+    {
+      "id": "src_components_taskcard_taskcard",
+      "label": "TaskCard()",
+      "degree": 8
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "degree": 7
+    },
+    {
+      "id": "src_hooks_useauth_useauth",
+      "label": "useAuth()",
+      "degree": 7
+    },
+    {
+      "id": "src_types_taskstatus",
+      "label": "TaskStatus",
+      "degree": 7
+    },
+    {
+      "id": "src_types_createtaskinput",
+      "label": "CreateTaskInput",
+      "degree": 7
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "login()",
+      "target": "request()",
+      "source_files": [
+        "src/api/authApi.ts",
+        "src/api/client.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "getTask()",
+      "target": "request()",
+      "source_files": [
+        "src/api/tasksApi.ts",
+        "src/api/client.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "peripheral node `getTask()` unexpectedly reaches hub `request()`"
+    },
+    {
+      "source": "TaskFormProps",
+      "target": "CreateTaskInput",
+      "source_files": [
+        "src/components/TaskForm.tsx",
+        "src/types.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "peripheral node `TaskFormProps` unexpectedly reaches hub `CreateTaskInput`"
+    },
+    {
+      "source": "UseTasksResult",
+      "target": "CreateTaskInput",
+      "source_files": [
+        "src/hooks/useTasks.ts",
+        "src/types.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "UseTasksResult",
+      "target": "Task",
+      "source_files": [
+        "src/hooks/useTasks.ts",
+        "src/types.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `react` connect `Community 1` to `Community 8`, `Community 2`, `Community 7`?",
+      "why": "High betweenness centrality (0.060) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `plugins` connect `Community 8` to `Community 1`?",
+      "why": "High betweenness centrality (0.048) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `devDependencies` connect `Community 5` to `Community 6`?",
+      "why": "High betweenness centrality (0.022) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `$schema`, `typescript`, `oxc` to the rest of the system?",
+      "why": "70 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 3` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 5` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

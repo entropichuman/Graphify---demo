@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    background: #ffffff;
+    color: #1c2320;
+    font-weight: 400;
+  }
+}
+
+@layer components {
+  .card {
+    border-radius: 12px;
+    border: 0.5px solid #e5e9e7;
+    background: #ffffff;
+  }
+
+  .card-hero {
+    border-radius: 12px;
+    border: 0.5px solid #e5e9e7;
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdfc 100%);
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    border: 0.5px solid #e5e9e7;
+  }
+
+  .pill-green {
+    background: #e1f5ee;
+    color: #1a5c45;
+    border-color: rgba(26, 92, 69, 0.15);
+  }
+
+  .pill-purple {
+    background: #eeedfe;
+    color: #534ab7;
+    border-color: rgba(83, 74, 183, 0.15);
+  }
+
+  .pill-amber {
+    background: #faeeda;
+    color: #7a5210;
+    border-color: rgba(122, 82, 16, 0.15);
+  }
+
+  .kbd {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 12px;
+    padding: 1px 6px;
+    border-radius: 6px;
+    border: 0.5px solid #e5e9e7;
+    background: #fafafa;
+    color: #1c2320;
+  }
+}
+
+/* Recharts label overrides — force weight 500. */
+.recharts-text {
+  font-weight: 500;
+}

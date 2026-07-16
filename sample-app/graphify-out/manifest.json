@@ -1,0 +1,147 @@
+{
+  ".oxlintrc.json": {
+    "mtime": 1784128474.772087,
+    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "semantic_hash": "029f4905006c1fffd96bc863e2d98d3e"
+  },
+  "package.json": {
+    "mtime": 1784128519.4554074,
+    "ast_hash": "d94e03540fdd96078127baf3f6e08e54",
+    "semantic_hash": "d94e03540fdd96078127baf3f6e08e54"
+  },
+  "src/App.tsx": {
+    "mtime": 1784128978.021102,
+    "ast_hash": "0eb5359410fc473dc410985984aaf092",
+    "semantic_hash": "0eb5359410fc473dc410985984aaf092"
+  },
+  "src/api/authApi.ts": {
+    "mtime": 1784128977.9350243,
+    "ast_hash": "bb00cc9c87b91dd873664f6d2b7cc5eb",
+    "semantic_hash": "bb00cc9c87b91dd873664f6d2b7cc5eb"
+  },
+  "src/api/client.ts": {
+    "mtime": 1784128977.9350243,
+    "ast_hash": "f068c83f117b824b523a9c15a24eb0a9",
+    "semantic_hash": "f068c83f117b824b523a9c15a24eb0a9"
+  },
+  "src/api/tasksApi.ts": {
+    "mtime": 1784128977.9350243,
+    "ast_hash": "2adbad73d6a626a7644f6012e6c90b82",
+    "semantic_hash": "2adbad73d6a626a7644f6012e6c90b82"
+  },
+  "src/components/Board.tsx": {
+    "mtime": 1784128978.0165844,
+    "ast_hash": "f5d76cd05e0693949e08680be932f14a",
+    "semantic_hash": "f5d76cd05e0693949e08680be932f14a"
+  },
+  "src/components/LoginBar.tsx": {
+    "mtime": 1784128978.0165844,
+    "ast_hash": "140e2e62d53d19b89d79b611e4888e9a",
+    "semantic_hash": "140e2e62d53d19b89d79b611e4888e9a"
+  },
+  "src/components/TaskCard.tsx": {
+    "mtime": 1784128977.9360216,
+    "ast_hash": "886544bed1cff2d2839a5a9b6d5b4711",
+    "semantic_hash": "886544bed1cff2d2839a5a9b6d5b4711"
+  },
+  "src/components/TaskForm.tsx": {
+    "mtime": 1784128977.9882016,
+    "ast_hash": "8e5bbb4e8e0fffe464354e52c03bc70b",
+    "semantic_hash": "8e5bbb4e8e0fffe464354e52c03bc70b"
+  },
+  "src/components/TaskList.tsx": {
+    "mtime": 1784128977.9360216,
+    "ast_hash": "afe1e230b15ff231d7f8922030cf594b",
+    "semantic_hash": "afe1e230b15ff231d7f8922030cf594b"
+  },
+  "src/context/AuthContext.tsx": {
+    "mtime": 1784128977.9360216,
+    "ast_hash": "37cc6f6a07ba58c9fc0f02607b9d4c50",
+    "semantic_hash": "37cc6f6a07ba58c9fc0f02607b9d4c50"
+  },
+  "src/hooks/useAuth.ts": {
+    "mtime": 1784128977.9360216,
+    "ast_hash": "dca91ac2d96c214f02b27d83c4c9991b",
+    "semantic_hash": "dca91ac2d96c214f02b27d83c4c9991b"
+  },
+  "src/hooks/useTasks.ts": {
+    "mtime": 1784128977.9360216,
+    "ast_hash": "ca1337e2e305e9e50545b0a02124095b",
+    "semantic_hash": "ca1337e2e305e9e50545b0a02124095b"
+  },
+  "src/main.tsx": {
+    "mtime": 1784128477.0342734,
+    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
+    "semantic_hash": "787e5a07efeb2bf6209d5937195f2f68"
+  },
+  "src/types.ts": {
+    "mtime": 1784128977.9350243,
+    "ast_hash": "6530f155a9afc0db071f187b6581aed4",
+    "semantic_hash": "6530f155a9afc0db071f187b6581aed4"
+  },
+  "src/utils/format.ts": {
+    "mtime": 1784128977.9350243,
+    "ast_hash": "7e10f6aeafa5b8a7e061873bfb290824",
+    "semantic_hash": "7e10f6aeafa5b8a7e061873bfb290824"
+  },
+  "src/utils/validate.ts": {
+    "mtime": 1784128977.9350243,
+    "ast_hash": "88173065ddd4c6c919c9d47dcf057f29",
+    "semantic_hash": "88173065ddd4c6c919c9d47dcf057f29"
+  },
+  "tsconfig.app.json": {
+    "mtime": 1784128475.0118814,
+    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "semantic_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a"
+  },
+  "tsconfig.json": {
+    "mtime": 1784128475.0886889,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": "a3d39fa780ebff65444de257f291ce6c"
+  },
+  "tsconfig.node.json": {
+    "mtime": 1784128475.1449018,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": "f9cb81ddcea69ffdab672fc8c48dca66"
+  },
+  "vite.config.ts": {
+    "mtime": 1784128476.9361002,
+    "ast_hash": "88439104b3c207f17d33ef3160e3b080",
+    "semantic_hash": "88439104b3c207f17d33ef3160e3b080"
+  },
+  "README.md": {
+    "mtime": 1784128475.2756734,
+    "ast_hash": "10495bfcc6c568eca4dab6dd5df795d3",
+    "semantic_hash": "10495bfcc6c568eca4dab6dd5df795d3"
+  },
+  "index.html": {
+    "mtime": 1784128519.266009,
+    "ast_hash": "a7eb5cb10659242303b2fc0b1fcf4c76",
+    "semantic_hash": "a7eb5cb10659242303b2fc0b1fcf4c76"
+  },
+  "public/favicon.svg": {
+    "mtime": 1784128475.6785696,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": "7e840862161341271697daa99a40d76b"
+  },
+  "public/icons.svg": {
+    "mtime": 1784128475.8642454,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": "3b4fcfcf393eca4d264dca4a4663bc37"
+  },
+  "src/assets/hero.png": {
+    "mtime": 1784128475.4226782,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": "aead493361b27e7510691c5d7072dfc1"
+  },
+  "src/assets/react.svg": {
+    "mtime": 1784128476.046944,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": "f0402b67b6ce880f65666bb49e841696"
+  },
+  "src/assets/vite.svg": {
+    "mtime": 1784128476.6926713,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": "9960a24288958394ac50e57ff638b036"
+  }
+}

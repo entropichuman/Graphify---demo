@@ -1,0 +1,259 @@
+:root {
+  --primary: #1a5c45;
+  --teal-light: #e1f5ee;
+  --teal-mid: #5dcaa5;
+  --purple-light: #eeedfe;
+  --purple-text: #534ab7;
+  --amber-light: #faeeda;
+  --border: rgba(0, 0, 0, 0.08);
+  --text: #1e2a24;
+  --muted: #6a7a72;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: #fbfaf7;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 24px 32px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.login-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.login-bar input {
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 0.5px solid var(--border);
+  font: inherit;
+  min-width: 220px;
+}
+
+.login-bar button {
+  padding: 6px 14px;
+  border-radius: 12px;
+  border: 0.5px solid var(--border);
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+}
+
+.login-bar button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-bar--in {
+  color: var(--muted);
+}
+
+.login-bar__error {
+  color: #c94a4a;
+  font-size: 0.85rem;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.board__error {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #fde7e7;
+  color: #7a2b2b;
+  margin: 0;
+}
+
+.board__columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.task-column {
+  background: white;
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 360px;
+}
+
+.task-column__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.task-column__header h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.task-column__count {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.task-column__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-column__empty {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.task-card {
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--teal-light);
+}
+
+.task-card__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.task-card__priority {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.task-card__title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.task-card__desc {
+  margin: 6px 0 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.task-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.task-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.task-card__actions select,
+.task-card__actions button {
+  border-radius: 12px;
+  border: 0.5px solid var(--border);
+  padding: 2px 6px;
+  background: white;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.75rem;
+}
+
+.task-form {
+  background: white;
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-form__row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.task-form__title {
+  flex: 1;
+  min-width: 220px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 0.5px solid var(--border);
+  font: inherit;
+}
+
+.task-form select,
+.task-form button {
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 0.5px solid var(--border);
+  background: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.task-form button[type="submit"] {
+  background: var(--primary);
+  color: white;
+  font-weight: 500;
+}
+
+.task-form__desc {
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 0.5px solid var(--border);
+  font: inherit;
+  min-height: 60px;
+  resize: vertical;
+}
+
+.task-form__error {
+  margin: 0;
+  color: #c94a4a;
+  font-size: 0.8rem;
+}
