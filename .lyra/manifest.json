@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "agents": {
+    "dependency-audit": {
+      "enabled": true,
+      "crewEnabled": false,
+      "confidence": "high",
+      "kind": "dev",
+      "lastScanDate": "2026-08-25T18:57:36.988Z",
+      "repoContextHash": "eyJwYWNrYWdlTWFuYWdlciI6Im5wbSIs",
+      "scopedPaths": [
+        "package.json",
+        "package-lock.json"
+      ]
+    },
+    "typescript-strict": {
+      "enabled": true,
+      "crewEnabled": false,
+      "confidence": "high",
+      "kind": "dev",
+      "lastScanDate": "2026-08-25T18:57:36.988Z",
+      "repoContextHash": "eyJwcmltYXJ5TGFuZ3VhZ2UiOiJUeXBl",
+      "scopedPaths": [
+        "sample-app/tsconfig.app.json",
+        "sample-app/tsconfig.node.json",
+        "presentation/tsconfig.app.json",
+        "presentation/tsconfig.node.json",
+        "src/"
+      ]
+    },
+    "security-hardening": {
+      "enabled": true,
+      "crewEnabled": false,
+      "confidence": "high",
+      "kind": "dev",
+      "lastScanDate": "2026-08-25T18:57:36.988Z",
+      "repoContextHash": "eyJwYWNrYWdlTWFuYWdlciI6Im5wbSIs",
+      "scopedPaths": [
+        "src/",
+        "package.json"
+      ]
+    }
+  }
+}
